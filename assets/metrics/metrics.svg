@@ -13,7 +13,11 @@
     </g>
     <g transform="translate(0, 103)">
       <text x="25" y="0" class="stat">Commits (last year)</text>
+<<<<<<< HEAD
       <text x="470" y="0" class="value" text-anchor="end">791</text>
+=======
+      <text x="470" y="0" class="value" text-anchor="end">783</text>
+>>>>>>> 098308b98f484404d465b22dafebcc89c6e97b9e
     </g>
     <g transform="translate(0, 126)">
       <text x="25" y="0" class="stat">Total PRs</text>
