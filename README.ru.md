@@ -1,255 +1,95 @@
 <div align="center">
 
-[![English](https://img.shields.io/badge/🇬🇧_English-555555?style=for-the-badge&labelColor=0D1117)](README.md)
-&nbsp;&nbsp;
-[![Русский](https://img.shields.io/badge/🇷🇺_Русский-00D9FF?style=for-the-badge&labelColor=0D1117)](README.ru.md)
+[![English](https://img.shields.io/badge/English-161616?style=for-the-badge)](README.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-26A641?style=for-the-badge)](README.ru.md)
 
-<sub>⬆️ Нажмите для смены языка / Click to switch language</sub>
+<img src="assets/profile/header.ru.svg" width="100%" alt="Даниил Штаркман, Fullstack-разработчик, открыт к работе" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=30&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=850&lines=Даниил+Штаркман;Web-разработчик+%7C+Backend-инженер;DevOps-инженер+%7C+Системный+администратор;Python-разработчик+%7C+Desktop-разработчик" alt="Typing SVG" />
+Создаю веб-приложения, API и настольные программы на TypeScript и Python и выпускаю их с помощью Docker и GitHub Actions.
 
-[![GitHub followers](https://img.shields.io/github/followers/Masterofowls?style=flat-square&logo=github&labelColor=0D1117&color=00D9FF)](https://github.com/Masterofowls)
-[![Profile Views](https://komarev.com/ghpvc/?username=Masterofowls&color=00D9FF&style=flat-square&label=Views)](https://github.com/Masterofowls)
-[![Experience](https://img.shields.io/badge/Опыт-6+_лет-00D9FF?style=flat-square&labelColor=0D1117)](#)
-[![Portfolio](https://img.shields.io/badge/Портфолио-masterofowls.github.io-00D9FF?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0D1117)](https://masterofowls.github.io/Masterofowls/)
+[![Портфолио](https://img.shields.io/badge/%D0%9F%D0%BE%D1%80%D1%82%D1%84%D0%BE%D0%BB%D0%B8%D0%BE-161616?style=for-the-badge&logo=googlechrome&logoColor=white)](https://masterofowls.github.io/Masterofowls/)
+[![Email](https://img.shields.io/badge/Email-161616?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mrdaniilsht@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-161616?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/froggytalents)
 
 </div>
 
----
+## Главный проект
 
-## Обо мне
+<p align="center">
+  <a href="https://github.com/Masterofowls/APIForge"><img src="https://raw.githubusercontent.com/Masterofowls/APIForge/HEAD/.github/readme/cover-ru.webp" width="600" alt="APIForge — настольный API-клиент" /></a>
+</p>
 
-Fullstack-разработчик. Создаю и поддерживаю программные решения полного цикла — от интерактивных фронтендов и надёжных backend-сервисов до контейнеризированных развёртываний и серверной инфраструктуры. Одинаково уверенно работаю в **Windows** и **Linux**, оперируя на каждом уровне стека: написание production-кода, автоматизация CI/CD пайплайнов, управление базами данных, настройка веб-серверов и администрирование VPS.
+Настольный клиент для HTTP, GraphQL, WebSocket и gRPC под Windows и Linux. Без учётной записи и телеметрии: коллекции хранятся на вашем компьютере.
 
-| Роль                        | Специализация                                                              |
-| :-------------------------- | :------------------------------------------------------------------------- |
-| **Web-разработчик**         | React, Next.js, TypeScript — адаптивные SPA/SSR приложения                 |
-| **Backend-инженер**         | Python (Django, FastAPI, Flask), Node.js — REST и GraphQL API              |
-| **DevOps-инженер**          | Docker, CI/CD (GitHub Actions, GitLab CI), Nginx, SSL/TLS, мониторинг      |
-| **Системный администратор** | Linux (Ubuntu/Debian) и Windows — управление серверами, SSH, systemd, cron |
-| **Python-разработчик**      | Автоматизация, боты, обработка данных, скрипты, async-фреймворки           |
-| **Desktop-разработчик**     | Tauri, Electron.js — кроссплатформенные нативные приложения                |
+**[Скачать](https://masterofowls.github.io/APIForge/)** · [Код](https://github.com/Masterofowls/APIForge) · <sub>Tauri · React · FastAPI</sub>
 
----
-
-## Личные качества
-
-|                                  |                                                                                                              |
-| :------------------------------- | :----------------------------------------------------------------------------------------------------------- |
-| **Стремление к сложности**       | Ищу технически сложные задачи, которые расширяют мои навыки и углубляют понимание систем на каждом уровне    |
-| **Долгосрочный подход**          | Подхожу к карьере с перспективой на долгий срок, инвестируя в мастерство, а не в быстрые решения             |
-| **Ответственность**              | Беру полную ответственность за результат — от начальной реализации до стабильной работы в production         |
-| **Индивидуальное развитие**      | Следую осознанному пути самостоятельного развития, постоянно расширяя компетенции в новых областях           |
-| **Постоянное совершенствование** | Мотивирован писать лучший код, осваивать сложные концепции и брать на себя больше инженерной ответственности |
-
----
-
-## Технический стек
-
-<details open>
-<summary><b>Frontend</b></summary>
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=0D1117)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&labelColor=0D1117)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black&labelColor=0D1117)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=0D1117)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white&labelColor=0D1117)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white&labelColor=0D1117)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white&labelColor=0D1117)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white&labelColor=0D1117)
-
-</div>
-
-- ES6+, async/await, строгая типизация TypeScript, React Hooks, Context API, Redux
-- Next.js SSR/SSG, App Router, API Routes, Middleware
-- Адаптивный дизайн, Mobile-First, Flexbox/Grid, CSS-анимации
-- Webpack, Vite, оптимизация бандлов
-
-</details>
-
-<details open>
-<summary><b>Backend</b></summary>
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=0D1117)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white&labelColor=0D1117)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white&labelColor=0D1117)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white&labelColor=0D1117)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=0D1117)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white&labelColor=0D1117)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white&labelColor=0D1117)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white&labelColor=0D1117)
-
-</div>
-
-- Django REST Framework, FastAPI async-эндпоинты, Flask микросервисы
-- PostgreSQL, MySQL, SQLite — проектирование схем, миграции, оптимизация запросов
-- JWT, OAuth 2.0, сессионная аутентификация, RBAC
-- WebSocket, real-time коммуникация, Telegram Bot API, сторонние интеграции
-
-</details>
-
-<details open>
-<summary><b>DevOps и системное администрирование</b></summary>
-<div align="center">
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white&labelColor=0D1117)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black&labelColor=0D1117)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white&labelColor=0D1117)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white&labelColor=0D1117)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white&labelColor=0D1117)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white&labelColor=0D1117)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white&labelColor=0D1117)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-FCA121?style=flat-square&logo=gitlab&logoColor=white&labelColor=0D1117)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white&labelColor=0D1117)
-
-</div>
-
-- Docker: Dockerfile, docker-compose, multi-stage сборки, оптимизация образов
-- CI/CD: GitHub Actions, GitLab CI — автоматическое тестирование, сборка, деплой
-- Linux (Ubuntu/Debian): администрирование VPS, SSH, systemd, cron, firewall, мониторинг
-- Windows: продвинутое системное администрирование, PowerShell-скрипты, управление средой
-- Nginx: reverse proxy, SSL/TLS (Let's Encrypt), раздача статики, балансировка нагрузки
-- Git: стратегии ветвления, merge/rebase, GitFlow, code review
-
-</details>
-
-<details open>
-<summary><b>Desktop и кроссплатформенная разработка</b></summary>
-<div align="center">
-
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black&labelColor=0D1117)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white&labelColor=0D1117)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black&labelColor=0D1117)
-![PyQt](https://img.shields.io/badge/PyQt-41CD52?style=flat-square&logo=qt&logoColor=white&labelColor=0D1117)
-
-</div>
-
-- Tauri: лёгкие, высокопроизводительные кроссплатформенные desktop-приложения
-- Electron.js: desktop-приложения для Windows, macOS, Linux
-- React Native + Expo: мобильные приложения для iOS и Android
-
-</details>
-
-<details>
-<summary><b>Тестирование и QA</b></summary>
-<div align="center">
-
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white&labelColor=0D1117)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white&labelColor=0D1117)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white&labelColor=0D1117)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white&labelColor=0D1117)
-
-</div>
-
-- E2E-тестирование с Playwright, автоматизация UI
-- Юнит- и интеграционные тесты с Jest и Pytest
-- API-тестирование (Postman), нагрузочное тестирование, анализ покрытия
-
-</details>
-
----
-
-## Проекты
+## Другие проекты
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### Telegram-бот для извлечения данных в реальном времени
-**`Python`** **`Telethon`** **`aiogram`** **`asyncio`**
-
-Разработал Telegram-бота, который подключается к каналам и чатам, извлекает структурированные данные в реальном времени и обрабатывает их для дальнейшего анализа. Реализовал асинхронную обработку сообщений, логику фильтрации и постоянное хранение извлечённых записей.
-
-</td>
-<td width="50%" valign="top">
-
-### Онлайн-медиаплеер
-**`React`** **`TypeScript`** **`Web Audio API`**
-
-Разработал функциональный онлайн-медиаплеер с управлением плейлистами, настройками эквалайзера, поддержкой стриминга и адаптивным интерфейсом. Обеспечил плавное воспроизведение и кроссбраузерную совместимость.
-
+<td width="100%" valign="top">
+<h3>NetProbe</h3>
+<p>Проверяет, доступны ли сайты и сервисы из вашей сети, заблокированы они или работают медленно. Веб, десктоп и Android.</p>
+<p><sub>Tauri · React · Rust · TypeScript</sub></p>
+<p><a href="https://netprobe-1.vercel.app">Демо</a> · <a href="https://github.com/Masterofowls/netprobe">Код</a></p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### Dashboard мониторинга данных в реальном времени
-**`FastAPI`** **`PostgreSQL`** **`Docker`** **`WebSocket`**
-
-Создал панель мониторинга, принимающую потоки данных в реальном времени, сохраняющую метрики в PostgreSQL и отображающую графики и индикаторы состояния. Контейнеризация с Docker. Реализованы live-обновления через WebSocket.
-
+<td width="100%" valign="top">
+<h3>NestStore</h3>
+<p>Маркетплейс независимых продавцов: витрина на Next.js и API на NestJS в одном монорепозитории.</p>
+<p><sub>Next.js · NestJS · Drizzle · PostgreSQL</sub></p>
+<p><a href="https://nest-store-web.vercel.app/">Демо</a> · <a href="https://github.com/Masterofowls/Nest_store">Код</a></p>
 </td>
-<td width="50%" valign="top">
-
-### Кроссплатформенный быстрый файловый менеджер
-**`Tauri`** **`JavaScript`** **`Rust`**
-
-Разработал лёгкий, высокопроизводительный desktop файловый менеджер на Tauri. Быстрый обход директорий, файловые операции, многовкладочная навигация и клавиатурный workflow. Нативная работа на Windows, macOS и Linux с минимальным потреблением ресурсов.
-
+</tr>
+<tr>
+<td width="100%" valign="top">
+<h3>Fluent File Explorer</h3>
+<p>Файловый менеджер со списком и сеткой, панелью предпросмотра и встроенным терминалом.</p>
+<p><sub>Tauri · React · TypeScript · Rust</sub></p>
+<p><a href="https://github.com/Masterofowls/File_Explorer">Код</a></p>
+</td>
+</tr>
+<tr>
+<td width="100%" valign="top">
+<h3>API Availability Bot</h3>
+<p>Telegram-бот, который параллельно выполняет 21 проверку сайта или API: DNS, протоколы, безопасность, скорость.</p>
+<p><sub>Python · Telegram Bot API</sub></p>
+<p><a href="https://t.me/apiurlbot">Открыть бота</a> · <a href="https://github.com/Masterofowls/API_Bot">Код</a></p>
 </td>
 </tr>
 </table>
 
----
+## Технологии
+
+**Frontend**<br/>
+![TypeScript](https://img.shields.io/badge/TypeScript-161616?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-161616?style=for-the-badge&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-161616?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-161616?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-161616?style=for-the-badge&logo=redux&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-161616?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-161616?style=for-the-badge&logo=css&logoColor=white)
+
+**Backend**<br/>
+![Python](https://img.shields.io/badge/Python-161616?style=for-the-badge&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-161616?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-161616?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-161616?style=for-the-badge&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-161616?style=for-the-badge&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-161616?style=for-the-badge&logo=nestjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161616?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-161616?style=for-the-badge&logo=mysql&logoColor=white)
+
+**DevOps**<br/>
+![Docker](https://img.shields.io/badge/Docker-161616?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161616?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-161616?style=for-the-badge&logo=gitlab&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-161616?style=for-the-badge&logo=nginx&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-161616?style=for-the-badge&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-161616?style=for-the-badge&logo=git&logoColor=white)
+
+**Десктоп и мобильные**<br/>
+![Rust](https://img.shields.io/badge/Rust-161616?style=for-the-badge&logo=rust&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-161616?style=for-the-badge&logo=tauri&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-161616?style=for-the-badge&logo=electron&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-161616?style=for-the-badge&logo=react&logoColor=white)
+
+**Тестирование**<br/>
+![Playwright](https://img.shields.io/badge/Playwright-161616?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Im04IDEyIDMgMyA1LTYiLz48L3N2Zz4%3D) ![Jest](https://img.shields.io/badge/Jest-161616?style=for-the-badge&logo=jest&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-161616?style=for-the-badge&logo=pytest&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-161616?style=for-the-badge&logo=postman&logoColor=white)
+
 
 ## Образование
 
-| Учебное заведение             | Специализация            | Период                  |
-| :---------------------------- | :----------------------- | :---------------------- |
-| **IT Колледж Хекслет**        | Веб-разработка           | 2023 — 2026 (ожидается) |
-| **Компьютерная Академия ШАГ** | Тестирование ПО (диплом) | 2021 — 2023             |
+- **Hexlet IT College**, веб-разработка, 2023–2026 (ожидается)
+- **Компьютерная академия STEP**, тестирование ПО, 2021–2023 ([диплом](diploma.jpg))
 
-> Активно программирую **6 лет**. Получил диплом сертифицированного **тестировщика ПО** в 2023 году. В настоящее время завершаю программу **веб-разработки** в IT Колледже Хекслет, выпуск ожидается в 2026 году.
+## Активность на GitHub
 
-<details>
-<summary><b>📜 Диплом по тестированию ПО — нажмите, чтобы посмотреть</b></summary>
-<div align="center">
-<br>
-<img src="diploma.jpg" alt="Диплом по тестированию ПО — Компьютерная Академия ШАГ, 2023" width="600" />
-<br><br>
-<sub>Компьютерная Академия ШАГ — Тестирование ПО, 2023</sub>
-</div>
-</details>
-
----
-
-## Статистика GitHub
-
-<div align="center">
-
-<!-- Карточки статистики генерируются воркфлоу Metrics и коммитятся в репозиторий (без лимитов) -->
-<img src="assets/metrics/metrics.svg" alt="GitHub Metrics — активность, репозитории и сообщество" />
-
-<img src="assets/metrics/languages.svg" alt="Наиболее используемые языки" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Masterofowls&theme=github-dark&hide_border=true&bg_color=0D1117&color=FFFFFF&line=00D9FF&point=00D9FF&area=true&area_color=00D9FF" alt="Contribution Graph" />
-
-<br><br>
+<p align="center">
+  <img src="assets/metrics/metrics.svg" width="410" alt="Статистика GitHub" />
+  <img src="assets/metrics/languages.svg" width="410" alt="Самые используемые языки" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="output/github-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="output/github-snake.svg" />
+  <img src="output/github-snake.svg" width="100%" alt="График вклада на GitHub" />
 </picture>
-
-</div>
-
----
-
-## Связаться со мной
-
-<div align="center">
-
-[![Написать Email](https://img.shields.io/badge/📧_Написать_Email-mrdaniilsht%40gmail.com-00D9FF?style=for-the-badge&labelColor=0D1117)](mailto:mrdaniilsht@gmail.com)
-
-[![Написать в Telegram](https://img.shields.io/badge/💬_Написать_в_Telegram-%40froggytalents-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0D1117)](https://t.me/froggytalents)
-
-[![Написать в Discord](https://img.shields.io/badge/🎮_Написать_в_Discord-%40maestroofowls-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D1117)](https://discord.com/channels/@maestroofowls)
-
-[![Открыть сайт-портфолио](https://img.shields.io/badge/🌐_Открыть_сайт--портфолио-masterofowls.github.io-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D1117)](https://masterofowls.github.io/Masterofowls/)
-
-<sub>Открыт к сотрудничеству и новым возможностям — не стесняйтесь написать!</sub>
-
-</div>

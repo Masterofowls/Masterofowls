@@ -1,247 +1,95 @@
 <div align="center">
 
-[![English](https://img.shields.io/badge/🇬🇧_English-00D9FF?style=for-the-badge&labelColor=0D1117)](README.md)
-&nbsp;&nbsp;
-[![Русский](https://img.shields.io/badge/🇷🇺_Русский-555555?style=for-the-badge&labelColor=0D1117)](README.ru.md)
+[![English](https://img.shields.io/badge/English-26A641?style=for-the-badge)](README.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-161616?style=for-the-badge)](README.ru.md)
 
-<sub>⬆️ Click to switch language / Нажмите для смены языка</sub>
+<img src="assets/profile/header.svg" width="100%" alt="Daniil Shtarkman, Fullstack Developer, open to work" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=30&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=850&lines=Daniil+Shtarkman;Web+Developer+%7C+Backend+Engineer;DevOps+Engineer+%7C+System+Administrator;Python+Developer+%7C+Desktop+App+Developer" alt="Typing SVG" />
+I build web apps, APIs and desktop tools with TypeScript and Python, and ship them with Docker and GitHub Actions.
 
-[![GitHub followers](https://img.shields.io/github/followers/Masterofowls?style=flat-square&logo=github&labelColor=0D1117&color=00D9FF)](https://github.com/Masterofowls)
-[![Profile Views](https://komarev.com/ghpvc/?username=Masterofowls&color=00D9FF&style=flat-square&label=Views)](https://github.com/Masterofowls)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-masterofowls.github.io-00D9FF?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0D1117)](https://masterofowls.github.io/Masterofowls/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161616?style=for-the-badge&logo=googlechrome&logoColor=white)](https://masterofowls.github.io/Masterofowls/)
+[![Email](https://img.shields.io/badge/Email-161616?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mrdaniilsht@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-161616?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/froggytalents)
 
 </div>
 
----
+## Featured project
 
-## About Me
+<p align="center">
+  <a href="https://github.com/Masterofowls/APIForge"><img src="https://raw.githubusercontent.com/Masterofowls/APIForge/HEAD/.github/readme/cover.webp" width="600" alt="APIForge, a desktop API client" /></a>
+</p>
 
-Fullstack Developer. I build and maintain full-cycle software solutions — from interactive frontends and robust backend services to containerized deployments and server infrastructure. Equally proficient on **Windows** and **Linux**, I operate at every layer of the stack: writing production-grade code, automating CI/CD pipelines, managing databases, configuring web servers, and administering VPS environments.
+A desktop API client for HTTP, GraphQL, WebSocket and gRPC on Windows and Linux. No account and no telemetry: collections stay on your computer.
 
-| Role                      | Focus                                                                 |
-| :------------------------ | :-------------------------------------------------------------------- |
-| **Web Developer**         | React, Next.js, TypeScript — responsive SPA/SSR applications          |
-| **Backend Engineer**      | Python (Django, FastAPI, Flask), Node.js — REST & GraphQL API design  |
-| **DevOps Engineer**       | Docker, CI/CD (GitHub Actions, GitLab CI), Nginx, SSL/TLS, monitoring |
-| **Python Developer**      | Automation, bots, data processing, scripting, async frameworks        |
-| **Desktop App Developer** | Tauri, Electron.js — cross-platform native applications               |
+**[Download](https://masterofowls.github.io/APIForge/)** · [Code](https://github.com/Masterofowls/APIForge) · <sub>Tauri · React · FastAPI</sub>
 
----
-
-## Personal Strengths
-
-|                            |                                                                                                                    |
-| :------------------------- | :----------------------------------------------------------------------------------------------------------------- |
-| **Driven by complexity**   | I seek out technically challenging tasks that push my limits and deepen my understanding of systems at every level |
-| **Long-term commitment**   | I approach my career with a long-term perspective, investing in mastery rather than shortcuts                      |
-| **Responsibility**         | I take full ownership of the work I deliver, from initial implementation through production stability              |
-| **Individual growth**      | I follow a deliberate, self-directed development path, continuously expanding my skill set across new domains      |
-| **Continuous improvement** | Consistently motivated to write better code, learn harder concepts, and take on greater engineering responsibility |
-
----
-
-## Technical Stack
-
-<details open>
-<summary><b>Frontend</b></summary>
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=0D1117)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&labelColor=0D1117)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black&labelColor=0D1117)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=0D1117)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white&labelColor=0D1117)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white&labelColor=0D1117)
-
-
-</div>
-
-- ES6+, async/await, TypeScript strict mode, React Hooks, Context API, Redux
-- Next.js SSR/SSG, App Router, API Routes, Middleware
-- Responsive design, Mobile-First, Flexbox/Grid, CSS animations
-- Webpack, Vite, bundle optimization
-
-</details>
-
-<details open>
-<summary><b>Backend</b></summary>
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=0D1117)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white&labelColor=0D1117)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white&labelColor=0D1117)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=0D1117)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white&labelColor=0D1117)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white&labelColor=0D1117)
-
-
-</div>
-
-- Django REST Framework, FastAPI async endpoints, Flask microservices
-- PostgreSQL, MySQL, SQLite — schema design, migrations, query optimization
-- JWT, OAuth 2.0, session-based auth, RBAC
-- WebSocket, real-time communication, Telegram Bot API, third-party integrations
-
-</details>
-
-<details open>
-<summary><b>DevOps & System Administration</b></summary>
-<div align="center">
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white&labelColor=0D1117)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black&labelColor=0D1117)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white&labelColor=0D1117)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white&labelColor=0D1117)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white&labelColor=0D1117)
-
-
-
-</div>
-
-- Docker: Dockerfile, docker-compose, multi-stage builds, image optimization
-- CI/CD: GitHub Actions, GitLab CI — automated testing, build, deploy pipelines
-- Nginx: reverse proxy, SSL/TLS (Let's Encrypt), static file serving, load balancing
-- Git: branching strategies, merge/rebase, GitFlow, code review
-
-</details>
-
-<details open>
-<summary><b>Desktop & Cross-Platform</b></summary>
-<div align="center">
-
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black&labelColor=0D1117)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white&labelColor=0D1117)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black&labelColor=0D1117)
-
-</div>
-
-- Tauri: lightweight, high-performance cross-platform desktop applications
-- Electron.js: desktop applications for Windows, macOS, Linux
-- React Native + Expo: mobile applications for iOS and Android
-
-</details>
-
-<details>
-<summary><b>Testing & QA</b></summary>
-<div align="center">
-
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white&labelColor=0D1117)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white&labelColor=0D1117)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white&labelColor=0D1117)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white&labelColor=0D1117)
-
-</div>
-
-- E2E testing with Playwright, UI automation
-- Unit and integration tests with Jest and Pytest
-- API testing (Postman), load testing, coverage analysis
-
-</details>
-
----
-
-## Projects
+## More projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### Real-time Telegram Data Extraction Bot
-**`Python`** **`Telethon`** **`aiogram`** **`asyncio`**
-
-Built a Telegram bot that connects to channels and chats, extracts structured data in real time, and processes it for further analysis. Implemented asynchronous message handling, filtering logic, and persistent storage for extracted records.
-
-</td>
-<td width="50%" valign="top">
-
-### Online Media Player
-**`React`** **`TypeScript`** **`Web Audio API`**
-
-Developed a feature-rich online media player with playlist management, equalizer controls, streaming support, and responsive UI. Designed for smooth playback and cross-browser compatibility with an intuitive interface.
-
+<td width="100%" valign="top">
+<h3>NetProbe</h3>
+<p>Checks whether websites and services are reachable, blocked or slow from your network. Runs on web, desktop and Android.</p>
+<p><sub>Tauri · React · Rust · TypeScript</sub></p>
+<p><a href="https://netprobe-1.vercel.app">Live demo</a> · <a href="https://github.com/Masterofowls/netprobe">Code</a></p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### Real-time Data Monitoring Dashboard
-**`FastAPI`** **`PostgreSQL`** **`Docker`** **`WebSocket`**
-
-Created a monitoring dashboard that ingests live data streams, stores metrics in PostgreSQL, and renders real-time charts and status indicators. Containerized with Docker for consistent deployment. Implemented WebSocket-based live updates.
-
+<td width="100%" valign="top">
+<h3>NestStore</h3>
+<p>A marketplace for independent sellers, with a Next.js storefront and a NestJS API in one monorepo.</p>
+<p><sub>Next.js · NestJS · Drizzle · PostgreSQL</sub></p>
+<p><a href="https://nest-store-web.vercel.app/">Live demo</a> · <a href="https://github.com/Masterofowls/Nest_store">Code</a></p>
 </td>
-<td width="50%" valign="top">
-
-### Cross-Platform Fast File Manager
-**`Tauri`** **`JavaScript`** **`Rust`**
-
-Developed a lightweight, high-performance desktop file manager using Tauri. Features include fast directory traversal, file operations, multi-tab navigation, and keyboard-driven workflow. Runs natively on Windows, macOS, and Linux with minimal resource footprint.
-
+</tr>
+<tr>
+<td width="100%" valign="top">
+<h3>Fluent File Explorer</h3>
+<p>A desktop file manager with list and grid views, a preview panel and a built-in terminal.</p>
+<p><sub>Tauri · React · TypeScript · Rust</sub></p>
+<p><a href="https://github.com/Masterofowls/File_Explorer">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="100%" valign="top">
+<h3>API Availability Bot</h3>
+<p>A Telegram bot that runs 21 checks in parallel on a website or API: DNS, protocols, security, performance.</p>
+<p><sub>Python · Telegram Bot API</sub></p>
+<p><a href="https://t.me/apiurlbot">Open bot</a> · <a href="https://github.com/Masterofowls/API_Bot">Code</a></p>
 </td>
 </tr>
 </table>
 
----
+## Tech stack
+
+**Frontend**<br/>
+![TypeScript](https://img.shields.io/badge/TypeScript-161616?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-161616?style=for-the-badge&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-161616?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-161616?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-161616?style=for-the-badge&logo=redux&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-161616?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-161616?style=for-the-badge&logo=css&logoColor=white)
+
+**Backend**<br/>
+![Python](https://img.shields.io/badge/Python-161616?style=for-the-badge&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-161616?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-161616?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-161616?style=for-the-badge&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-161616?style=for-the-badge&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-161616?style=for-the-badge&logo=nestjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161616?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-161616?style=for-the-badge&logo=mysql&logoColor=white)
+
+**DevOps**<br/>
+![Docker](https://img.shields.io/badge/Docker-161616?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161616?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-161616?style=for-the-badge&logo=gitlab&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-161616?style=for-the-badge&logo=nginx&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-161616?style=for-the-badge&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-161616?style=for-the-badge&logo=git&logoColor=white)
+
+**Desktop and mobile**<br/>
+![Rust](https://img.shields.io/badge/Rust-161616?style=for-the-badge&logo=rust&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-161616?style=for-the-badge&logo=tauri&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-161616?style=for-the-badge&logo=electron&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-161616?style=for-the-badge&logo=react&logoColor=white)
+
+**Testing**<br/>
+![Playwright](https://img.shields.io/badge/Playwright-161616?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Im04IDEyIDMgMyA1LTYiLz48L3N2Zz4%3D) ![Jest](https://img.shields.io/badge/Jest-161616?style=for-the-badge&logo=jest&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-161616?style=for-the-badge&logo=pytest&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-161616?style=for-the-badge&logo=postman&logoColor=white)
+
 
 ## Education
 
-| Institution               | Specialization             | Period                 |
-| :------------------------ | :------------------------- | :--------------------- |
-| **Hexlet IT College**     | Web Development            | 2023 — 2026 (expected) |
-| **Computer Academy STEP** | Software Testing (diploma) | 2021 — 2023            |
+- **Hexlet IT College**, Web Development, 2023 to 2026 (expected)
+- **Computer Academy STEP**, Software Testing, 2021 to 2023 ([diploma](diploma.jpg))
 
-> Actively programming for **6 years**. Graduated as a certified **Software Tester** in 2023. Currently completing a **Web Development** program at Hexlet IT College, expected graduation in 2026.
+## GitHub activity
 
-<details>
-<summary><b>📜 Software Testing Diploma — click to view</b></summary>
-<div align="center">
-<br>
-<img src="diploma.jpg" alt="Software Testing Diploma — Computer Academy STEP, 2023" width="600" />
-<br><br>
-<sub>Computer Academy STEP — Software Testing, 2023</sub>
-</div>
-</details>
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<!-- Self-generated stat cards (committed by the Metrics workflow — no rate limits) -->
-<img src="assets/metrics/metrics.svg" alt="GitHub Metrics — activity, repositories & community" />
-
-<img src="assets/metrics/languages.svg" alt="Most Used Languages" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Masterofowls&theme=github-dark&hide_border=true&bg_color=0D1117&color=FFFFFF&line=00D9FF&point=00D9FF&area=true&area_color=00D9FF" alt="Contribution Graph" />
-
-<br><br>
+<p align="center">
+  <img src="assets/metrics/metrics.svg" width="410" alt="GitHub statistics" />
+  <img src="assets/metrics/languages.svg" width="410" alt="Most used languages" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="output/github-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="output/github-snake.svg" />
+  <img src="output/github-snake.svg" width="100%" alt="GitHub contribution graph" />
 </picture>
-
-</div>
-
----
-
-## Let's Connect
-
-<div align="center">
-
-[![Email Me](https://img.shields.io/badge/📧_Email_Me-mrdaniilsht%40gmail.com-00D9FF?style=for-the-badge&labelColor=0D1117)](mailto:mrdaniilsht@gmail.com)
-
-[![Message on Telegram](https://img.shields.io/badge/💬_Message_on_Telegram-%40froggytalents-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0D1117)](https://t.me/froggytalents)
-
-[![Chat on Discord](https://img.shields.io/badge/🎮_Chat_on_Discord-%40maestroofowls-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D1117)](https://discord.com/channels/@maestroofowls)
-
-[![Visit Portfolio Website](https://img.shields.io/badge/🌐_Visit_Portfolio_Website-masterofowls.github.io-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D1117)](https://masterofowls.github.io/Masterofowls/)
-
-<sub>Open to collaboration and new opportunities — feel free to reach out!</sub>
-
-</div>

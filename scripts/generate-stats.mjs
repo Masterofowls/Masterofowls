@@ -20,11 +20,16 @@ const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
 const OUT_DIR = resolve(dirname(fileURLToPath(import.meta.url)), '..', 'assets', 'metrics');
 
 const THEME = {
-  bg: '#0D1117',
-  accent: '#00D9FF',
-  text: '#FFFFFF',
-  muted: '#8B949E',
-  radius: 10,
+  bg: '#121212',
+  border: '#2A2A2A',
+  text: '#F5F5F5',
+  muted: '#A3A3A3',
+  radius: 16,
+  // Both cards share one size so they line up side by side in the README.
+  width: 495,
+  height: 220,
+  // Contribution-graph greens, then greys for the smaller languages.
+  ramp: ['#39D353', '#26A641', '#1B7F33', '#11602A', '#D4D4D4', '#A3A3A3', '#737373', '#525252'],
 };
 
 if (!TOKEN) {
@@ -125,8 +130,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const fmt = (n) => new Intl.NumberFormat('en-US').format(n);
 
 function overviewSvg(s) {
-  const W = 495;
-  const H = 195;
+  const { width: W, height: H } = THEME;
   const rows = [
     ['Total Stars Earned', s.stars],
     ['Commits (last year)', s.commits],
@@ -135,13 +139,12 @@ function overviewSvg(s) {
     ['Followers', s.followers],
     ['Public Repos', s.repos],
   ];
-  const startY = 70;
-  const gap = 20;
+  const startY = 80;
+  const gap = 23;
   const body = rows
     .map(([label, value], i) => {
       const y = startY + i * gap;
-      const delay = 300 + i * 120;
-      return `    <g transform="translate(0, ${y})" style="animation: fadeIn 0.5s ease-in-out forwards; animation-delay: ${delay}ms; opacity: 0;">
+      return `    <g transform="translate(0, ${y})">
       <text x="25" y="0" class="stat">${esc(label)}</text>
       <text x="${W - 25}" y="0" class="value" text-anchor="end">${fmt(value)}</text>
     </g>`;
@@ -151,28 +154,26 @@ function overviewSvg(s) {
   return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(s.name)} GitHub stats">
   <style>
     .bg { fill: ${THEME.bg}; }
-    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.accent}; }
-    .stat { font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.text}; }
-    .value { font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.accent}; }
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; } }
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.text}; }
+    .stat { font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.muted}; }
+    .value { font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.text}; }
   </style>
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="${THEME.radius}" class="bg" />
-  <text x="25" y="40" class="title">${esc(s.name)} — GitHub Stats</text>
-  <line x1="25" y1="52" x2="${W - 25}" y2="52" stroke="${THEME.accent}" stroke-opacity="0.35" />
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="${THEME.radius}" class="bg" stroke="${THEME.border}" />
+  <text x="25" y="40" class="title">GitHub stats</text>
 ${body}
 </svg>`;
 }
 
 function languagesSvg(s) {
-  const W = 495;
+  const { width: W, height: H } = THEME;
   const top = [...s.languages.entries()]
-    .map(([name, v]) => ({ name, size: v.size, color: v.color || THEME.accent }))
+    .map(([name, v]) => ({ name, size: v.size }))
     .sort((a, b) => b.size - a.size)
-    .slice(0, 8);
+    .slice(0, 8)
+    .map((l, i) => ({ ...l, color: THEME.ramp[i] }));
   const total = top.reduce((acc, l) => acc + l.size, 0) || 1;
   top.forEach((l) => (l.pct = (l.size / total) * 100));
 
-  const H = 105 + Math.ceil(top.length / 2) * 26;
   const barY = 62;
   const barW = W - 50;
 
@@ -193,7 +194,7 @@ function languagesSvg(s) {
       const col = i % 2;
       const row = Math.floor(i / 2);
       const lx = 25 + col * colW;
-      const ly = listStartY + row * 26;
+      const ly = listStartY + row * 30;
       return `  <g transform="translate(${lx}, ${ly})">
     <circle cx="6" cy="-4" r="5" fill="${l.color}" />
     <text x="18" y="0" class="lang">${esc(l.name)} ${l.pct.toFixed(2)}%</text>
@@ -204,14 +205,14 @@ function languagesSvg(s) {
   return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most used languages">
   <style>
     .bg { fill: ${THEME.bg}; }
-    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.accent}; }
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.text}; }
     .lang { font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${THEME.text}; }
   </style>
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="${THEME.radius}" class="bg" />
-  <text x="25" y="40" class="title">Most Used Languages</text>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="${THEME.radius}" class="bg" stroke="${THEME.border}" />
+  <text x="25" y="40" class="title">Most used languages</text>
   <clipPath id="barclip"><rect x="25" y="${barY}" width="${barW}" height="10" rx="5" /></clipPath>
   <g clip-path="url(#barclip)">
-    <rect x="25" y="${barY}" width="${barW}" height="10" fill="#21262D" />
+    <rect x="25" y="${barY}" width="${barW}" height="10" fill="${THEME.border}" />
     ${bar}
   </g>
 ${list}
