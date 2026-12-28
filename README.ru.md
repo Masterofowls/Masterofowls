@@ -24,40 +24,32 @@
 
 ## Другие проекты
 
-<table>
-<tr>
-<td width="100%" valign="top">
-<h3>NetProbe</h3>
+### NetProbe
+
+<p align="center">
+  <a href="https://github.com/Masterofowls/netprobe"><img src="mysite_design/covers/netprobe-ru.png" width="600" alt="NetProbe: список сервисов и их состояние"/></a>
+</p>
+
 <p>Проверяет, доступны ли сайты и сервисы из вашей сети, заблокированы они или работают медленно. Веб, десктоп и Android.</p>
-<p><sub>Tauri · React · Rust · TypeScript</sub></p>
-<p><a href="https://netprobe-1.vercel.app">Демо</a> · <a href="https://github.com/Masterofowls/netprobe">Код</a></p>
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-<h3>NestStore</h3>
+<p><a href="https://netprobe-1.vercel.app">Демо</a> · <a href="https://github.com/Masterofowls/netprobe">Код</a> · <sub>Tauri · React · Rust · TypeScript</sub></p>
+
+### NestStore
+
+<p align="center">
+  <a href="https://github.com/Masterofowls/Nest_store"><img src="mysite_design/covers/neststore-ru.png" width="600" alt="NestStore: каталог товаров"/></a>
+</p>
+
 <p>Маркетплейс независимых продавцов: витрина на Next.js и API на NestJS в одном монорепозитории.</p>
-<p><sub>Next.js · NestJS · Drizzle · PostgreSQL</sub></p>
-<p><a href="https://nest-store-web.vercel.app/">Демо</a> · <a href="https://github.com/Masterofowls/Nest_store">Код</a></p>
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-<h3>Fluent File Explorer</h3>
-<p>Файловый менеджер со списком и сеткой, панелью предпросмотра и встроенным терминалом.</p>
-<p><sub>Tauri · React · TypeScript · Rust</sub></p>
-<p><a href="https://github.com/Masterofowls/File_Explorer">Код</a></p>
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-<h3>API Availability Bot</h3>
+<p><a href="https://nest-store-web.vercel.app/">Демо</a> · <a href="https://github.com/Masterofowls/Nest_store">Код</a> · <sub>Next.js · NestJS · Drizzle · PostgreSQL</sub></p>
+
+### API Availability Bot
+
+<p align="center">
+  <a href="https://github.com/Masterofowls/API_Bot"><img src="mysite_design/covers/apibot-ru.png" width="600" alt="API Bot: список проверок"/></a>
+</p>
+
 <p>Telegram-бот, который параллельно выполняет 21 проверку сайта или API: DNS, протоколы, безопасность, скорость.</p>
-<p><sub>Python · Telegram Bot API</sub></p>
-<p><a href="https://t.me/apiurlbot">Открыть бота</a> · <a href="https://github.com/Masterofowls/API_Bot">Код</a></p>
-</td>
-</tr>
-</table>
+<p><a href="https://t.me/apiurlbot">Открыть бота</a> · <a href="https://github.com/Masterofowls/API_Bot">Код</a> · <sub>Python · Telegram Bot API</sub></p>
 
 ## Технологии
 

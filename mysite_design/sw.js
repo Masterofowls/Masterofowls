@@ -1,9 +1,10 @@
-const CACHE_NAME = "masterofowls-portfolio-v1";
+const CACHE_NAME = "masterofowls-portfolio-v7";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./photo.jpg",
   "./manifest.json",
+  "./favicon.svg",
   "./icon-192.svg",
   "./icon-512.svg",
 ];

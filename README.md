@@ -24,40 +24,32 @@ A desktop API client for HTTP, GraphQL, WebSocket and gRPC on Windows and Linux.
 
 ## More projects
 
-<table>
-<tr>
-<td width="100%" valign="top">
-<h3>NetProbe</h3>
+### NetProbe
+
+<p align="center">
+  <a href="https://github.com/Masterofowls/netprobe"><img src="mysite_design/covers/netprobe.png" width="600" alt="NetProbe, a list of services with their status"/></a>
+</p>
+
 <p>Checks whether websites and services are reachable, blocked or slow from your network. Runs on web, desktop and Android.</p>
-<p><sub>Tauri · React · Rust · TypeScript</sub></p>
-<p><a href="https://netprobe-1.vercel.app">Live demo</a> · <a href="https://github.com/Masterofowls/netprobe">Code</a></p>
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-<h3>NestStore</h3>
+<p><a href="https://netprobe-1.vercel.app">Live demo</a> · <a href="https://github.com/Masterofowls/netprobe">Code</a> · <sub>Tauri · React · Rust · TypeScript</sub></p>
+
+### NestStore
+
+<p align="center">
+  <a href="https://github.com/Masterofowls/Nest_store"><img src="mysite_design/covers/neststore.png" width="600" alt="NestStore, the product catalogue"/></a>
+</p>
+
 <p>A marketplace for independent sellers, with a Next.js storefront and a NestJS API in one monorepo.</p>
-<p><sub>Next.js · NestJS · Drizzle · PostgreSQL</sub></p>
-<p><a href="https://nest-store-web.vercel.app/">Live demo</a> · <a href="https://github.com/Masterofowls/Nest_store">Code</a></p>
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-<h3>Fluent File Explorer</h3>
-<p>A desktop file manager with list and grid views, a preview panel and a built-in terminal.</p>
-<p><sub>Tauri · React · TypeScript · Rust</sub></p>
-<p><a href="https://github.com/Masterofowls/File_Explorer">Code</a></p>
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-<h3>API Availability Bot</h3>
+<p><a href="https://nest-store-web.vercel.app/">Live demo</a> · <a href="https://github.com/Masterofowls/Nest_store">Code</a> · <sub>Next.js · NestJS · Drizzle · PostgreSQL</sub></p>
+
+### API Availability Bot
+
+<p align="center">
+  <a href="https://github.com/Masterofowls/API_Bot"><img src="mysite_design/covers/apibot.png" width="600" alt="API Bot, the list of checks it runs"/></a>
+</p>
+
 <p>A Telegram bot that runs 21 checks in parallel on a website or API: DNS, protocols, security, performance.</p>
-<p><sub>Python · Telegram Bot API</sub></p>
-<p><a href="https://t.me/apiurlbot">Open bot</a> · <a href="https://github.com/Masterofowls/API_Bot">Code</a></p>
-</td>
-</tr>
-</table>
+<p><a href="https://t.me/apiurlbot">Open bot</a> · <a href="https://github.com/Masterofowls/API_Bot">Code</a> · <sub>Python · Telegram Bot API</sub></p>
 
 ## Tech stack
 
