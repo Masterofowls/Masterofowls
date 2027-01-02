@@ -25,7 +25,7 @@
     </g>
     <g transform="translate(0, 172)">
       <text x="25" y="0" class="stat">Followers</text>
-      <text x="470" y="0" class="value" text-anchor="end">43</text>
+      <text x="470" y="0" class="value" text-anchor="end">44</text>
     </g>
     <g transform="translate(0, 195)">
       <text x="25" y="0" class="stat">Public Repos</text>
